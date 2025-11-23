@@ -1,0 +1,2 @@
+# LearningSQL
+Me learning SQL
